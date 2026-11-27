@@ -1,0 +1,19 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+server/.env
+client/.env
+
+# Dependencies, builds, and test output
+**/node_modules/
+**/dist/
+**/coverage/
+*.tsbuildinfo
+
+# Local tooling
+*.log
+*.local
+.DS_Store
+Thumbs.db
+.idea/
